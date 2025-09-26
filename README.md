@@ -1,0 +1,1 @@
+# Algorand-Dapp-Typescript-Template.
